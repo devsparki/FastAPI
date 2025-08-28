@@ -1,0 +1,9 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+
+[project]
+name = "advanced-fastapi-issue-tracker"
+version = "0.1.0"
+description = "Advanced FastAPI Issue Tracker with JWT, RBAC, Redis cache, Celery and Docker"
+readme = "README.md"
+requires-python = ">=3.11"
